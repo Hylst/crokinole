@@ -86,3 +86,7 @@ visant vers le bas (côté adverse, angle brut ~90°).
   freiner part loin), mais ça peut surprendre un nouveau joueur qui s'attendrait à ce qu'un
   tir « moyen » reste sur le plateau. Non corrigé : c'est un choix d'équilibrage, pas un
   bug, et il sort du périmètre du correctif demandé.
+
+## Audit du 27/11/2026
+
+- [ ] Ajouter des commandes clavier ou documenter une jouabilité souris/tactile uniquement.

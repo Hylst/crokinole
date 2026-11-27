@@ -933,7 +933,7 @@ export default function Crokinole() {
                   className="w-56 py-3 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:brightness-110 font-bold text-white shadow-lg active:scale-95 transition-all">
                   🤖 Contre l'IA
                 </button>
-                <p className="text-[#7d6a54] text-[11px] mt-6">Conçu par Hylst&nbsp;-&nbsp;Geoffroy</p>
+                <p className="text-[#7d6a54] text-[11px] mt-6">Conçu par Geoffroy Streit (Hylst) avec l'aide d'une IA</p>
               </div>
             )}
           </div>
@@ -1062,7 +1062,7 @@ export default function Crokinole() {
           </div>
 
           <div className="text-[10px] text-center text-[#685c4e] leading-relaxed">
-            Physique réaliste • Collisions élastiques • Particules<br />
+            Physique de palets • Collisions élastiques • Particules<br />
             Conçu par <span className="text-[#a08a6e] font-semibold">Hylst&nbsp;-&nbsp;Geoffroy</span>
           </div>
         </div>
@@ -1109,7 +1109,7 @@ export default function Crokinole() {
         </div>
       )}
 
-      <div className="mt-8 text-[#685c4e] text-xs tracking-widest">JEU DE TABLE CLASSIQUE CANADIEN • © Hylst - Geoffroy</div>
+      <div className="mt-8 text-[#685c4e] text-xs tracking-widest">JEU DE TABLE CLASSIQUE CANADIEN • © Geoffroy Streit (Hylst) avec l'aide d'une IA</div>
     </div>
   );
 }
