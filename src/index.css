@@ -49,4 +49,4 @@ body {
 }
 
 /* Accessibilite mobile : le pinch zoom reste possible sur la surface de jeu. */
-canvas, .touch-none { touch-action: pinch-zoom !important; }
+canvas, svg.touch-none { touch-action: pinch-zoom !important; }
