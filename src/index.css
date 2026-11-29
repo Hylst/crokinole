@@ -47,3 +47,6 @@ body {
   from { opacity: 0; transform: scale(0.96) translateY(10px); }
   to { opacity: 1; transform: scale(1) translateY(0); }
 }
+
+/* Accessibilite mobile : le pinch zoom reste possible sur la surface de jeu. */
+canvas, .touch-none { touch-action: pinch-zoom !important; }
