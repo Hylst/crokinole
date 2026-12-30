@@ -933,7 +933,7 @@ export default function Crokinole() {
                   className="w-56 py-3 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:brightness-110 font-bold text-white shadow-lg active:scale-95 transition-all">
                   🤖 Contre l'IA
                 </button>
-                <p className="text-[#7d6a54] text-[11px] mt-6">Conçu par Geoffroy Streit (Hylst) avec l'aide d'une IA</p>
+                <p className="text-[#7d6a54] text-[11px] mt-6">Conçu par Geoffroy Streit (Hylst) avec l'aide d'une IA. Graphismes générés par IA.</p>
               </div>
             )}
           </div>
